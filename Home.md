@@ -42,3 +42,14 @@
 
 ![1 회원가입](https://user-images.githubusercontent.com/80368511/160138247-6cfe906f-5f42-440b-a69a-2bac4e8d8ceb.PNG)
 
+ + 로그인
+
+![2 로그인](https://user-images.githubusercontent.com/80368511/160138410-213aa9ff-2412-4d93-93b8-99a20711f874.PNG)
+ 
+ + 카테고리
+![3 카테고리](https://user-images.githubusercontent.com/80368511/160138458-5ff14377-8ee6-45de-8fe6-026fdedc1a80.PNG)
+ 
+ + 상품리스트
+ 
+![4 상품리스트](https://user-images.githubusercontent.com/80368511/160138528-15e85f3c-c37a-487d-b224-5a3e0128f4d3.PNG)
+
