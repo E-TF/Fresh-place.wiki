@@ -88,15 +88,21 @@
 
  + 주문내역상세
 
-
+![13 주문내역상세](https://user-images.githubusercontent.com/80368511/160139797-f52ea29a-3419-4c3d-92a5-d78dd6d1ba99.PNG)
 
  + 상품후기관리
 
+![14 상품후기관리](https://user-images.githubusercontent.com/80368511/160139819-6e8ef34c-0dbd-4baf-9ccd-fe6b050bc10d.PNG)
 
  + 상품후기작성
 
+![15 상품후기작성](https://user-images.githubusercontent.com/80368511/160139834-4d572aca-aef0-4d1c-9ca6-1e4477597f1e.PNG)
 
  + 배송지관리
 
+![16 배송지관리](https://user-images.githubusercontent.com/80368511/160139870-fe01b8f5-cae3-4fac-9669-826d1ebce994.PNG)
 
  + 개인정보수정
+
+![17 개인정보수정](https://user-images.githubusercontent.com/80368511/160139887-d1c9e9da-cbe3-4096-b206-e39e7cb76838.PNG)
+
