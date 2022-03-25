@@ -38,4 +38,7 @@
 
 ## 04. 화면정의
 
-   
+ + 회원가입
+
+![1 회원가입](https://user-images.githubusercontent.com/80368511/160138247-6cfe906f-5f42-440b-a69a-2bac4e8d8ceb.PNG)
+
