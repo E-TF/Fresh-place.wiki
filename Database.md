@@ -111,3 +111,11 @@ create table payment(
     updated_at timestamp not null default CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
 );
 ```
+## ☑️ Use Data
+- 코드데이터
+- 상품데이터
+- 회원데이터
+- 주소데이터
+- 이미지데이터
+- 주문데이터
+- 결제데이터
