@@ -5,15 +5,16 @@
 
 ## 02. 주요기능
 
+ + 토큰 기반 인증방식
  + 카테고리를 통한 식자재 분류 및 관리
  + 식자재 검색을 통한 빠른 상품찾기
  + 장바구니를 통한 편리한 장보기
- + 제품 리뷰 조회 및 리뷰 작성
  + 등급 별 할인혜택
- + 상품 결제 및 구매 상품 내역 조회
+ + 결제 api 를 통한 주문
+ + 구매 상품 내역 조회
 
 ## 03. 사용 기술 및 환경
-### Java11, Spring Boot, MySQL, Redis, Jenkins, Docker, Ngrinder, React(Node v18.14.1), Post man
+### Java11, Spring Boot, MySQL, Redis, JPA, Jenkins, Docker, Ngrinder, React(Node v18.14.1), Post man(10v)
 
  + java 11
    + LTS 버전
@@ -36,3 +37,6 @@
  + Jenkins
    + 오픈소스이기 때문에 무료임.
    + 자동화 테스트 
+
+ + Postman use url
+   + ![test url](https://github.com/E-TF/Fresh-place/assets/80368511/edec96e3-0029-4f05-9693-0c18f78818c4) 
