@@ -12,7 +12,8 @@
  + 등급 별 할인혜택
  + 상품 결제 및 구매 상품 내역 조회
 
-## 03. 기술스택
+## 03. 사용 기술 및 환경
+### Java11, Spring Boot, MySQL, Redis, Jenkins, Docker, Ngrinder, React(Node v18.14.1), Post man
 
  + java 11
    + LTS 버전
