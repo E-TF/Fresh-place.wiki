@@ -44,4 +44,5 @@
 
 [#20] MVC에서 상태 변경 메서드가 엔티티에 있으면 안되는 이유
 
-[#21] nGrinder로 캐시 사용 유무 TPS 측정하기 
+[#21] nGrinder로 캐시 사용 유무 TPS 측정하기
+- https://github.com/E-TF/Fresh-place/issues/37
