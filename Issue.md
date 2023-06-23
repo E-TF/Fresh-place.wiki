@@ -9,6 +9,7 @@
 [#5] 회원가입 PasswordEncoder 를 구현체에 의존하지 않고 추상화에 의존하기
 
 [#6] MEMBER ID 생성, 수정 시 `동시성 문제` 해결하기
+ + https://github.com/E-TF/Fresh-place/issues/16
 
 [#7] Builder Pattern vs Factory method pattern
 
