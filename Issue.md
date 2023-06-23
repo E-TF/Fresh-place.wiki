@@ -31,10 +31,10 @@
 [#14] 원격스토리지의 데이터베이스 정보 Jasypt로 인코딩하기
 
 [#15] SecurityContext에 Authentication객체 없어도 NPE가 발생하지 않는 이유
-
-- https://github.com/E-TF/Fresh-place/issues/23
+ + https://github.com/E-TF/Fresh-place/issues/23
 
 [#16] 상품 이미지를 리사이징하여 성능 개선하기
+ + https://github.com/E-TF/Fresh-place/issues/17
 
 [#17] 비동기 실패 작업을 관리자에게 메일을 보내 failover 처리하기
 
@@ -46,7 +46,7 @@
 [#20] MVC에서 상태 변경 메서드가 엔티티에 있으면 안되는 이유
 
 [#21] nGrinder로 캐시 사용 유무 TPS 측정
-- https://github.com/E-TF/Fresh-place/issues/37
+ + https://github.com/E-TF/Fresh-place/issues/37
 
 [#22] jstat 으로 GC 모니터링
-- https://github.com/E-TF/Fresh-place/issues/40
+ + https://github.com/E-TF/Fresh-place/issues/40
