@@ -18,6 +18,7 @@
  + https://github.com/E-TF/Fresh-place/issues/54
 
 [#10] 코드성 테이블 삭제하고 `ENUM` 사용하기
+ + https://github.com/E-TF/Fresh-place/issues/10
 
 [#11] 상품데이터 캐시 조회로 성능 개선하기
 
