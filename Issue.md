@@ -15,7 +15,6 @@
 [#8] 예외 출력을 제외한 불필요한 log 사용 지양하기
 
 [#9] 필드가 unkwon 타입일 때 `제네릭` 사용하기
-
  + https://github.com/E-TF/Fresh-place/issues/54
 
 [#10] 코드성 테이블 삭제하고 `ENUM` 사용하기
@@ -39,10 +38,12 @@
 [#18] 스레드 풀을 고정된 크기로 사용했을 때 문제점
 
 [#19] 트랜잭션 접근 제어자를 protected로 사용하면 안되는 이유
-
 - https://github.com/E-TF/Fresh-place/issues/36
 
 [#20] MVC에서 상태 변경 메서드가 엔티티에 있으면 안되는 이유
 
-[#21] nGrinder로 캐시 사용 유무 TPS 측정하기
+[#21] nGrinder로 캐시 사용 유무 TPS 측정
 - https://github.com/E-TF/Fresh-place/issues/37
+
+[#22] jstat 으로 GC 모니터링
+- https://github.com/E-TF/Fresh-place/issues/40
