@@ -35,6 +35,7 @@
 
 [#16] 상품 이미지를 리사이징하여 성능 개선하기
  + https://kiwideveloper.tistory.com/70
+ + https://kiwideveloper.tistory.com/80
  + https://github.com/E-TF/Fresh-place/issues/17
 
 [#17] 비동기 실패 작업을 관리자에게 메일을 보내 failover 처리하기
