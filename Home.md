@@ -1,7 +1,7 @@
 ## 01. 프로젝트 개요
  + 신선식품 전문 e 커머스 웹 구현  
 
-## 04. 사용 기술 및 환경
+## 02. 사용 기술 및 환경
 ### Java11, Spring Boot, MySQL, Redis, JPA, Jenkins, Docker, Ngrinder, React(Node v18.14.1), Post man(10v)
 ![사용기술및환경](https://github.com/E-TF/Fresh-place/assets/80368511/51057063-0eec-48e3-9dde-db351ed58307)
  + java 11
@@ -29,9 +29,6 @@
  + Postman use url
    + ![test url](https://github.com/E-TF/Fresh-place/assets/80368511/edec96e3-0029-4f05-9693-0c18f78818c4)
 
-## 02. 서버 구조
- + ![deploy@1 25x](https://github.com/E-TF/Fresh-place/assets/80368511/3e73da4d-7a99-4dbe-8738-84f641257135)
-
 ## 03. 주요기능
  + 토큰 기반 인증방식
  + 카테고리를 통한 식자재 분류 및 관리
@@ -41,3 +38,6 @@
  + 등급 별 할인혜택
  + 결제 api 를 통한 주문
  + 구매 상품 내역 조회
+
+## 04. 서버 구조
+ + ![deploy@1 25x](https://github.com/E-TF/Fresh-place/assets/80368511/3e73da4d-7a99-4dbe-8738-84f641257135)
