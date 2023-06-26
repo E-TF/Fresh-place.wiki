@@ -31,7 +31,7 @@
 
 ## 03. 주요기능
  + 토큰 기반 인증방식 
-   + https://github.com/E-TF/Fresh-place/wiki/Token-Authentication
+   + https://github.com/E-TF/Fresh-place/wiki/01.-Token-Authentication
  + 카테고리를 통한 식자재 분류 및 관리
  + 식자재 검색을 통한 빠른 상품찾기
  + 장바구니를 통한 편리한 장보기
